@@ -1,0 +1,7 @@
+defaults:
+  - default
+  - default_rnn
+  - default_supervised
+  - _self_
+
+name: supervised_rnn
